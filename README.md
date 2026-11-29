@@ -4,8 +4,8 @@
 
 > 格物以穷其理，玄象以见其形；朔隐望显，一线相叠——物质世界与精神世界共居于同一片深空，唯独凝视屏幕的你，是穿过第四面墙的那道边界。
 
-- **◈ 精查图谱（经典学术工作台）**：[https://miracleqihe.github.io/astraia/](https://miracleqihe.github.io/astraia/)
-- **◐ 朔望叠影（三维双界天文台）**：[https://miracleqihe.github.io/astraia/syzygy/](https://miracleqihe.github.io/astraia/syzygy/)
+- **◈ 精查图谱（经典学术工作台）**：[https://www.astraialore.com/](https://www.astraialore.com/)
+- **◐ 朔望叠影（三维双界天文台）**：[https://www.astraialore.com/astraia/syzygy/](https://www.astraialore.com/astraia/syzygy/)
 - **网站状态**：已上线，支持资料按需加载与完整性校验。
 
 | 核心维度 | 现行线上规模 |
@@ -290,7 +290,7 @@ npm.cmd --prefix web run build
 
 ### 4. 线上访问
 
-可通过 [Astraia 网站](https://miracleqihe.github.io/astraia/)浏览图谱与阅读资料。
+可通过 [Astraia 网站](https://www.astraialore.com/)浏览图谱与阅读资料。
 
 ---
 
